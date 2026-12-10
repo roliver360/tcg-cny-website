@@ -195,6 +195,21 @@
   .a-status{margin-left:auto;font-weight:700}
   .a-status.open{color:#7ED492}
   .a-status.closed{color:#FF9DA2}
+  .pill-status{margin-left:auto}
+  .pill-status.live{background:rgba(64,190,120,.18);color:#A9E8C6;border:1px solid rgba(64,190,120,.5)}
+  .pill-status.soon{background:rgba(245,185,33,.14);color:var(--gold-soft);border:1px solid rgba(245,185,33,.45)}
+  .pill-type.rumor{background:rgba(150,110,255,.16);color:#D3C2FF;border:1px solid rgba(150,110,255,.45)}
+  .feed-updated{display:flex;align-items:center;gap:9px;color:var(--muted);font-weight:600;font-size:.95rem;margin-bottom:10px}
+  .feed-dot{width:9px;height:9px;border-radius:50%;background:#7ED492;flex:none;animation:feedpulse 2.2s ease-out infinite}
+  @keyframes feedpulse{0%{box-shadow:0 0 0 0 rgba(126,212,146,.45)}70%{box-shadow:0 0 0 9px rgba(126,212,146,0)}100%{box-shadow:0 0 0 0 rgba(126,212,146,0)}}
+  .a-shop{
+    display:inline-flex;align-items:center;gap:8px;margin-left:auto;padding:10px 18px;min-height:44px;
+    border-radius:999px;border:1px solid rgba(245,185,33,.5);color:var(--gold-soft);font-weight:700;
+    font-size:.95rem;text-decoration:none;background:rgba(245,185,33,.08);
+    transition:background .15s ease,border-color .15s ease,color .15s ease;
+  }
+  .a-shop:hover{background:rgba(245,185,33,.18);border-color:var(--gold);color:var(--gold)}
+  .a-shop svg{width:16px;height:16px;flex:none}
   .empty{
     border:1px dashed var(--line-strong);border-radius:var(--radius);padding:36px;text-align:center;color:var(--muted);
   }
@@ -385,6 +400,7 @@
   @media (prefers-reduced-motion:reduce){
     html{scroll-behavior:auto}
     .hero-emblem{animation:none}
+    .feed-dot{animation:none}
     *{transition:none !important}
   }
 </style>
@@ -492,7 +508,7 @@
       <div class="sec-head">
         <div class="rule"></div>
         <h2>Latest Alerts</h2>
-        <p class="lead">This is a preview of the live feed format. When the feed is live, each verified alert that posts to the Facebook Page and Discord will appear here too, newest first, with the retailer link and the time it was confirmed. Closed windows stay listed and marked closed, so you can trust what still shows as open.</p>
+        <p class="lead">Every verified alert that posts to the Facebook Page and Discord appears here too, newest first, with the retailer link and the time it was posted. Check the status chip on each card to see what is open now and what is coming up next.</p>
       </div>
       <div class="chips" id="gameChips" role="group" aria-label="Filter alerts by game">
         <button class="chip" type="button" data-game="all" aria-pressed="true">All Games</button>
@@ -507,72 +523,12 @@
         <button class="chip" type="button" data-game="digimon" aria-pressed="false">Digimon</button>
         <button class="chip" type="button" data-game="dragonball" aria-pressed="false">Dragon Ball Super</button>
       </div>
-      <p class="feed-note">Cards below are preview examples in the live feed format. Live alerts will carry confirmed prices and availability only, and will link straight to the retailer.</p>
+      <p class="feed-note">Every alert here also posts to the Facebook Page and Discord. Follow the retailer link on each card to go straight to the listing.</p>
+      <p class="feed-updated" id="feedUpdated"><span class="feed-dot" aria-hidden="true"></span><span id="feedUpdatedText">Loading the latest alerts</span></p>
       <p class="feed-count" id="feedCount" aria-live="polite"></p>
-      <div class="alert-grid" id="alertGrid">
-        <article class="acard" data-game="pokemon">
-          <div class="a-top"><span class="pill pill-game">Pokémon</span><span class="pill pill-type drop">Drop</span><span class="pill-prev">Preview</span></div>
-          <h3>Elite Trainer Box Drop Opens Online</h3>
-          <p>Launch morning drop for the newest expansion. The alert carries the direct retailer link and the confirmed start time so members can go straight to the listing.</p>
-          <div class="a-foot"><span class="a-retail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1.7-5h14.6L21 9M3 9h18M3 9v11a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V9"/><path d="M9 21v-6h6v6"/></svg>Pokémon Center</span><span class="a-time">Example time 9:14 AM</span><span class="a-status open">Listed as open</span></div>
-        </article>
-        <article class="acard" data-game="onepiece">
-          <div class="a-top"><span class="pill pill-game">One Piece</span><span class="pill pill-type">Restock</span><span class="pill-prev">Preview</span></div>
-          <h3>Booster Packs Restocked in Store</h3>
-          <p>Fresh stock confirmed on the shelf at a Central New York location. The alert names the store area so members nearby can plan a trip.</p>
-          <div class="a-foot"><span class="a-retail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1.7-5h14.6L21 9M3 9h18M3 9v11a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V9"/><path d="M9 21v-6h6v6"/></svg>Target</span><span class="a-time">Example time 10:02 AM</span><span class="a-status open">Listed as open</span></div>
-        </article>
-        <article class="acard" data-game="lorcana">
-          <div class="a-top"><span class="pill pill-game">Lorcana</span><span class="pill pill-type">News</span><span class="pill-prev">Preview</span></div>
-          <h3>New Lorcana Chapter Prerelease Dates Shared</h3>
-          <p>Stores across the region share prerelease weekend plans. The full listing joins the events feed once shops and start times are confirmed.</p>
-          <div class="a-foot"><span class="a-retail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1.7-5h14.6L21 9M3 9h18M3 9v11a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V9"/><path d="M9 21v-6h6v6"/></svg>Local Game Stores</span><span class="a-time">Example time 11:20 AM</span><span class="a-status open">Listed as open</span></div>
-        </article>
-        <article class="acard" data-game="magic">
-          <div class="a-top"><span class="pill pill-game">Magic: The Gathering</span><span class="pill pill-type event">Event</span><span class="pill-prev">Preview</span></div>
-          <h3>Friday Night Magic Draft Night</h3>
-          <p>A weekly draft with local players. Event alerts list the shop, the start time, and the format before the weekend arrives.</p>
-          <div class="a-foot"><span class="a-retail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1.7-5h14.6L21 9M3 9h18M3 9v11a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V9"/><path d="M9 21v-6h6v6"/></svg>Local Game Store</span><span class="a-time">Example time Friday 6:30 PM</span><span class="a-status open">Listed as open</span></div>
-        </article>
-        <article class="acard" data-game="yugioh">
-          <div class="a-top"><span class="pill pill-game">Yu-Gi-Oh!</span><span class="pill pill-type">Restock</span><span class="pill-prev">Preview</span></div>
-          <h3>Structure Decks Back on Shelves</h3>
-          <p>Restock confirmed in store. The alert notes which location area reported stock so members are not driving across the region on a guess.</p>
-          <div class="a-foot"><span class="a-retail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1.7-5h14.6L21 9M3 9h18M3 9v11a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V9"/><path d="M9 21v-6h6v6"/></svg>Best Buy</span><span class="a-time">Example time 11:47 AM</span><span class="a-status closed">Window closed</span></div>
-        </article>
-        <article class="acard" data-game="unionarena">
-          <div class="a-top"><span class="pill pill-game">Union Arena</span><span class="pill pill-type">News</span><span class="pill-prev">Preview</span></div>
-          <h3>New Union Arena Set Announced for Spring</h3>
-          <p>Release news with the confirmed launch window. Preorder details join the feed when local stores open their lists.</p>
-          <div class="a-foot"><span class="a-retail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1.7-5h14.6L21 9M3 9h18M3 9v11a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V9"/><path d="M9 21v-6h6v6"/></svg>Local Game Stores</span><span class="a-time">Example time 12:15 PM</span><span class="a-status open">Listed as open</span></div>
-        </article>
-        <article class="acard" data-game="riftbound">
-          <div class="a-top"><span class="pill pill-game">Riftbound</span><span class="pill pill-type drop">Drop</span><span class="pill-prev">Preview</span></div>
-          <h3>Riftbound Launch Product Arrives Locally</h3>
-          <p>Launch stock lands at shops across Central New York. The alert rounds up confirmed locations in one place so members can pick the closest shop.</p>
-          <div class="a-foot"><span class="a-retail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1.7-5h14.6L21 9M3 9h18M3 9v11a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V9"/><path d="M9 21v-6h6v6"/></svg>Local Game Stores</span><span class="a-time">Example time 1:05 PM</span><span class="a-status open">Listed as open</span></div>
-        </article>
-        <article class="acard" data-game="gundam">
-          <div class="a-top"><span class="pill pill-game">Gundam Card Game</span><span class="pill pill-type event">Event</span><span class="pill-prev">Preview</span></div>
-          <h3>Gundam Card Game Learn to Play Afternoon</h3>
-          <p>A welcoming session for new players with loaner decks at the shop. Event alerts include the shop name and the start time.</p>
-          <div class="a-foot"><span class="a-retail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1.7-5h14.6L21 9M3 9h18M3 9v11a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V9"/><path d="M9 21v-6h6v6"/></svg>Local Game Store</span><span class="a-time">Example time Saturday 1:00 PM</span><span class="a-status open">Listed as open</span></div>
-        </article>
-        <article class="acard" data-game="digimon">
-          <div class="a-top"><span class="pill pill-game">Digimon</span><span class="pill pill-type">Restock</span><span class="pill-prev">Preview</span></div>
-          <h3>Digimon Booster Boxes Restocked Online</h3>
-          <p>Online restock confirmed at the retailer. The alert links straight to the listing while stock lasts.</p>
-          <div class="a-foot"><span class="a-retail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1.7-5h14.6L21 9M3 9h18M3 9v11a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V9"/><path d="M9 21v-6h6v6"/></svg>GameStop</span><span class="a-time">Example time 2:21 PM</span><span class="a-status closed">Window closed</span></div>
-        </article>
-        <article class="acard" data-game="dragonball">
-          <div class="a-top"><span class="pill pill-game">Dragon Ball Super</span><span class="pill pill-type">News</span><span class="pill-prev">Preview</span></div>
-          <h3>Dragon Ball Super Tournament Series Announced</h3>
-          <p>A new local tournament series for the season. Dates and shops join the events listing as each stop is confirmed.</p>
-          <div class="a-foot"><span class="a-retail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1.7-5h14.6L21 9M3 9h18M3 9v11a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V9"/><path d="M9 21v-6h6v6"/></svg>Local Game Stores</span><span class="a-time">Example time 3:40 PM</span><span class="a-status open">Listed as open</span></div>
-        </article>
-      </div>
+      <div class="alert-grid" id="alertGrid"></div>
       <div class="empty" id="feedEmpty" hidden>
-        <p>No preview alerts for this game yet. Live alerts will appear here as they are confirmed.</p>
+        <p>No alerts for this game right now. Try another game or check back soon for the next round of alerts.</p>
       </div>
     </div>
   </section>
@@ -944,35 +900,175 @@
     });
   }
 
-  var chips = Array.prototype.slice.call(document.querySelectorAll("#gameChips .chip"));
-  var cards = Array.prototype.slice.call(document.querySelectorAll("#alertGrid .acard"));
+  var FALLBACK_FEED = {"updated": "2026-12-10T17:05:00-05:00", "alerts": [{"id": "2026-12-10-target-one-piece-drawings", "category": "Online Drop", "games": ["One Piece"], "title": "Target One Piece Illustration Box Drawings Open", "summary": "Target has opened a separate drawing for each One Piece Illustration Box. Vol. 9 Sanji and Pudding and Vol. 10 Shanks and Benn Beckman are $23.99 each, and each box holds OP17 and OP18 packs plus promo cards. Entry is one per guest per drawing and no closing time is listed, so enter soon.", "retailer": "Target", "posted": "Thu, Dec 10, 2:44 PM", "status": "Open Now", "link": "https://www.target.com/p/one-piece-card-game-shanks-benn-beckman-illustration-box-ib-10/-/A-1012438501", "link_label": "Enter at Target"}, {"id": "2026-12-10-target-pallets-rumor", "category": "Rumor", "games": ["Pokémon"], "title": "Target Pokémon Pallets Reported December 11", "summary": "Unconfirmed. Reports say most Target stores may receive a Pokémon TCG replenishment pallet on Friday, December 11 at store opening, and select stores may get a second pallet of earlier releases on Sunday, December 13 with purchase limits expected. Target has not confirmed this restock and contents and prices are unknown.", "retailer": "Target", "posted": "Thu, Dec 10, 3:17 AM", "status": "Coming Dec 11", "link": "https://www.target.com/b/pokemon/-/N-569t0?sortBy=newest", "link_label": "Pokémon at Target"}, {"id": "2026-12-10-best-buy-gift-ready-deals", "category": "Announcement", "games": ["All"], "title": "Best Buy Trading Card Deals Start December 11", "summary": "Best Buy Gift Ready Deals run Friday, December 11 through Thursday, December 17, with savings of up to 50 percent on holiday gifts including trading cards. Best Buy has not listed which trading card products are included, so check the selection early on December 11 and confirm the seller and final price before you buy.", "retailer": "Best Buy", "posted": "Thu, Dec 10, 3:17 AM", "status": "Starts Dec 11", "link": "https://corporate.bestbuy.com/2026/holiday-deals/", "link_label": "Deal details at Best Buy"}, {"id": "2026-12-10-local-events", "category": "Local Events", "games": ["Lorcana", "Magic: The Gathering", "Riftbound"], "title": "Local Events for Thursday, December 10", "summary": "Tonight across Central New York: Thursday Night Lorcana at Flipside Gaming in Clifton Park at 6 PM with free entry, Thursday Pauper at Unplugged Gaming in Manlius at 6:30 PM, MTG Pauper at Legacy Games in Webster at 6:30 PM, and Nexus Night Riftbound at Dame Games in North Syracuse and Ravenswood Comics in New Hartford, both at 6 PM.", "retailer": "Local Shops", "posted": "Thu, Dec 10, 6:09 AM", "status": "Tonight", "link": "https://www.facebook.com/TCGCNYPage/", "link_label": "Full list on the Facebook Page"}, {"id": "2026-12-10-riftbound-regional-philadelphia", "category": "Event", "games": ["Riftbound"], "title": "Riftbound Regional Philadelphia Badge Sales Open", "summary": "Badge sales are open for Riftbound Regional Philadelphia, running February 12 to 14, 2027 at the Pennsylvania Convention Center. A Standard Admission Badge is required to attend, Main Event tickets are sold separately, each attendee may hold one badge, and competitors need a valid Riot Account.", "retailer": "Tixr", "posted": "Thu, Dec 10, 2:31 AM", "status": "Open Now", "link": "https://www.tixr.com/groups/riftboundus/events/riftbound-regional-philadelphia-216831", "link_label": "Badges at Tixr"}, {"id": "2026-12-08-riftbound-convergence-fest", "category": "Event", "games": ["Riftbound"], "title": "Riftbound Convergence Fest at Local Game Stores", "summary": "Riot is bringing Convergence Fest to participating local game stores across the United States from Wednesday, December 9 through Tuesday, December 15. Participating stores hand out the exclusive Ionic Spark promo while supplies last, so check with your local shop before you go.", "retailer": "Local Shops", "posted": "Tue, Dec 8", "status": "Happening Now", "link": "https://playriftbound.com/en-us/news/announcements/celebrate-convergence-fest-at-american-game-stores", "link_label": "Details at Riftbound"}, {"id": "2026-12-08-euic-registration", "category": "Event", "games": ["Pokémon"], "title": "2027 Europe International Championships Registration Opens Soon", "summary": "Competitor registration for the 2027 Europe International Championships opens in two waves through the registration portal. Wave 1 is December 15 at 2:00 PM Eastern and Wave 2 is December 16 at 4:00 AM Eastern, with spectator registration December 16 at 2:00 PM Eastern. The event runs February 19 to 21, 2027 at ExCeL London.", "retailer": "Pokémon", "posted": "Tue, Dec 8", "status": "Opens Dec 15", "link": "https://www.pokemon.com/us/news/registration-for-the-2027-europe-international-championships-opens-soon", "link_label": "Details at Pokémon"}]};
+
+  var GAME_NAMES = {
+    pokemon: "Pokémon",
+    onepiece: "One Piece",
+    lorcana: "Lorcana",
+    magic: "Magic: The Gathering",
+    yugioh: "Yu-Gi-Oh!",
+    unionarena: "Union Arena",
+    riftbound: "Riftbound",
+    gundam: "Gundam Card Game",
+    digimon: "Digimon",
+    dragonball: "Dragon Ball Super"
+  };
+
+  var STORE_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l1.7-5h14.6L21 9M3 9h18M3 9v11a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V9"/><path d="M9 21v-6h6v6"/></svg>';
+  var ARROW_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>';
+  var MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  var DAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+
+  var grid = document.getElementById("alertGrid");
   var count = document.getElementById("feedCount");
   var empty = document.getElementById("feedEmpty");
+  var updatedText = document.getElementById("feedUpdatedText");
+  var chips = Array.prototype.slice.call(document.querySelectorAll("#gameChips .chip"));
 
-  function applyFilter(game, label){
-    var shown = 0;
-    cards.forEach(function(card){
-      var match = game === "all" || card.getAttribute("data-game") === game;
-      card.hidden = !match;
-      if (match) shown++;
+  var currentAlerts = [];
+  var currentGame = "all";
+  var currentLabel = "All Games";
+
+  function formatUpdated(iso){
+    var m = /^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/.exec(iso || "");
+    if (!m) return "";
+    var year = parseInt(m[1], 10);
+    var month = parseInt(m[2], 10);
+    var day = parseInt(m[3], 10);
+    var hour = parseInt(m[4], 10);
+    var minute = m[5];
+    var dow = new Date(Date.UTC(year, month - 1, day)).getUTCDay();
+    var ampm = hour >= 12 ? "PM" : "AM";
+    var h12 = hour % 12;
+    if (h12 === 0) h12 = 12;
+    return DAYS[dow] + ", " + MONTHS[month - 1] + " " + day + ", " + year + " at " + h12 + ":" + minute + " " + ampm + " ET";
+  }
+
+  function statusTone(status){
+    if (status === "Open Now" || status === "Happening Now" || status === "Tonight") return "live";
+    return "soon";
+  }
+
+  function categoryClass(category){
+    if (category === "Online Drop") return "pill pill-type drop";
+    if (category === "Rumor") return "pill pill-type rumor";
+    if (category.indexOf("Event") !== -1) return "pill pill-type event";
+    return "pill pill-type";
+  }
+
+  function buildCard(alert){
+    var card = document.createElement("article");
+    card.className = "acard";
+
+    var top = document.createElement("div");
+    top.className = "a-top";
+    (alert.games || []).forEach(function(game){
+      var pill = document.createElement("span");
+      pill.className = "pill pill-game";
+      pill.textContent = game === "All" ? "All Games" : game;
+      top.appendChild(pill);
     });
+    var cat = document.createElement("span");
+    cat.className = categoryClass(alert.category || "");
+    cat.textContent = alert.category || "";
+    top.appendChild(cat);
+    var status = document.createElement("span");
+    status.className = "pill pill-status " + statusTone(alert.status || "");
+    status.textContent = alert.status || "";
+    top.appendChild(status);
+    card.appendChild(top);
+
+    var title = document.createElement("h3");
+    title.textContent = alert.title || "";
+    card.appendChild(title);
+
+    var summary = document.createElement("p");
+    summary.textContent = alert.summary || "";
+    card.appendChild(summary);
+
+    var foot = document.createElement("div");
+    foot.className = "a-foot";
+    var retail = document.createElement("span");
+    retail.className = "a-retail";
+    retail.innerHTML = STORE_ICON;
+    retail.appendChild(document.createTextNode(alert.retailer || ""));
+    foot.appendChild(retail);
+    var time = document.createElement("span");
+    time.className = "a-time";
+    time.textContent = "Posted " + (alert.posted || "");
+    foot.appendChild(time);
+    if (alert.link) {
+      var shop = document.createElement("a");
+      shop.className = "a-shop";
+      shop.href = alert.link;
+      shop.target = "_blank";
+      shop.rel = "noopener";
+      shop.textContent = alert.link_label || "View at retailer";
+      shop.insertAdjacentHTML("beforeend", ARROW_ICON);
+      foot.appendChild(shop);
+    }
+    card.appendChild(foot);
+    return card;
+  }
+
+  function matches(alert, slug){
+    if (slug === "all") return true;
+    var games = alert.games || [];
+    if (games.indexOf("All") !== -1) return true;
+    var name = GAME_NAMES[slug];
+    return name ? games.indexOf(name) !== -1 : false;
+  }
+
+  function applyFilter(){
+    var shown = 0;
+    var cards = grid ? grid.children : [];
+    for (var i = 0; i < cards.length; i++) {
+      var alert = currentAlerts[i];
+      var match = alert ? matches(alert, currentGame) : false;
+      cards[i].hidden = !match;
+      if (match) shown++;
+    }
     if (empty) empty.hidden = shown !== 0;
     if (count) {
-      count.textContent = game === "all"
-        ? "Showing all " + shown + " preview alerts."
-        : "Showing " + shown + " preview alert" + (shown === 1 ? "" : "s") + " for " + label + ".";
+      if (currentGame === "all") {
+        count.textContent = shown === 1 ? "Showing 1 alert." : "Showing all " + shown + " alerts.";
+      } else {
+        count.textContent = "Showing " + shown + " alert" + (shown === 1 ? "" : "s") + " for " + currentLabel + ".";
+      }
     }
+  }
+
+  function renderFeed(data){
+    if (!grid) return;
+    currentAlerts = (data && data.alerts) ? data.alerts : [];
+    grid.innerHTML = "";
+    currentAlerts.forEach(function(alert){ grid.appendChild(buildCard(alert)); });
+    if (updatedText) {
+      var formatted = data && data.updated ? formatUpdated(data.updated) : "";
+      updatedText.textContent = formatted ? "Feed updated " + formatted : "Live alert feed";
+    }
+    applyFilter();
   }
 
   chips.forEach(function(chip){
     chip.addEventListener("click", function(){
       chips.forEach(function(c){ c.setAttribute("aria-pressed", "false"); });
       chip.setAttribute("aria-pressed", "true");
-      applyFilter(chip.getAttribute("data-game"), chip.textContent.trim());
+      currentGame = chip.getAttribute("data-game");
+      currentLabel = chip.textContent.trim();
+      applyFilter();
     });
   });
 
-  applyFilter("all", "All Games");
+  renderFeed(FALLBACK_FEED);
+
+  if (window.fetch) {
+    fetch("alerts.json", { cache: "no-store" })
+      .then(function(res){ if (!res.ok) { throw new Error("feed unavailable"); } return res.json(); })
+      .then(function(data){ if (data && data.alerts && data.alerts.length) { renderFeed(data); } })
+      .catch(function(){ });
+  }
 })();
 </script>
 </body>
