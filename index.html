@@ -265,6 +265,24 @@
   .fair-note{margin-top:24px;color:var(--muted);border:1px solid var(--line);border-radius:14px;padding:18px 22px;background:rgba(12,34,71,.55)}
   .fair-note b{color:#fff}
 
+  /* Safe trading */
+  #safetrade{background:linear-gradient(180deg,rgba(18,58,109,.30),rgba(18,58,109,0) 340px)}
+  .safe-route{
+    display:flex;gap:28px;align-items:center;flex-wrap:wrap;justify-content:space-between;
+    background:linear-gradient(120deg,var(--navy-800),var(--navy-850));
+    border:1px solid var(--line-strong);border-radius:var(--radius);padding:28px 32px;margin-bottom:22px;
+  }
+  .safe-route h3{font-size:1.7rem;text-transform:uppercase}
+  .safe-route p{color:var(--muted);max-width:36rem;margin-top:6px}
+  .safe-route .route-btns{display:flex;gap:12px;flex-wrap:wrap}
+  .safe-grid{margin-top:22px}
+  .safe-cta{
+    margin-top:28px;display:flex;gap:18px;align-items:center;flex-wrap:wrap;justify-content:space-between;
+    border:1px solid rgba(245,185,33,.4);border-radius:var(--radius);padding:26px 28px;background:rgba(245,185,33,.07);
+  }
+  .safe-cta h3{font-size:1.6rem;text-transform:uppercase}
+  .safe-cta p{color:var(--muted);max-width:36rem;margin-top:6px}
+
   /* Optics */
   .optics-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
   .opt-list{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:16px}
@@ -386,6 +404,7 @@
       <a href="#find">Find Us</a>
       <a href="#essentials">Essentials</a>
       <a href="#guide">Buyers Guide</a>
+      <a href="#safetrade">Safe Trading</a>
       <a href="#events">Events</a>
       <a href="#optics">TCG Optics</a>
       <a href="#support">Support</a>
@@ -429,7 +448,7 @@
       <div class="sec-head">
         <div class="rule"></div>
         <h2>Find Us Where Collectors Gather</h2>
-        <p class="lead">Three places, one community. Follow the Page for alerts, join the group to talk with local collectors, and hop into Discord for fast alerts and chat.</p>
+        <p class="lead">Three places, one community. Follow the Page for alerts. Talk and trade in the Facebook group. Chat live on Discord for fast alerts and conversation.</p>
       </div>
       <div class="find-grid">
         <article class="fcard">
@@ -445,7 +464,7 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9.5" cy="7.5" r="3.5"/><path d="M22 21v-2a4 4 0 0 0-3-3.85"/><path d="M15.5 4.15a3.5 3.5 0 0 1 0 6.7"/></svg>
           </div>
           <h3>Facebook Group</h3>
-          <p>The main gathering place for Central New York collectors. Share finds, ask questions, trade stories, and help fellow members track down cards close to home.</p>
+          <p>The main gathering place for Central New York collectors and the home for buying and selling and trading in TCG CNY. Share finds, ask questions, and help fellow members track down cards close to home.</p>
           <a class="btn btn-gold" href="https://facebook.com/groups/1752781305880402/" target="_blank" rel="noopener">Join the Group</a>
         </article>
         <article class="fcard">
@@ -453,7 +472,7 @@
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.6 5.3A16 16 0 0 0 14.6 4l-.2.4a13 13 0 0 1 3.4 1.7 12.6 12.6 0 0 0-10.5 0A13 13 0 0 1 10.7 4.4L10.5 4a16 16 0 0 0-4 1.3C3.9 9.1 3.4 12.7 3.6 16.3a16 16 0 0 0 4.9 2.4l.5-.8a10.7 10.7 0 0 1-1.9-1c.2-.1.3-.2.5-.3a12 12 0 0 0 9.9 0c.2.1.3.2.5.3-.6.4-1.2.7-1.9 1l.5.8a16 16 0 0 0 4.9-2.4c.3-4.1-.7-7.7-2.9-11zM9.7 15.3c-1 0-1.7-.9-1.7-2s.7-2 1.7-2 1.8.9 1.7 2c0 1.1-.7 2-1.7 2zm5.5 0c-1 0-1.7-.9-1.7-2s.7-2 1.7-2 1.8.9 1.7 2c0 1.1-.7 2-1.7 2z"/></svg>
           </div>
           <h3>Discord Server</h3>
-          <p>Fast alerts and ongoing chat in one place. Channels follow the games members care about most, so you can watch only the titles you collect.</p>
+          <p>Chat live on Discord for fast alerts and ongoing conversation. Channels follow the games members care about most, so you can watch only the titles you collect.</p>
           <a class="btn btn-ghost" href="https://facebook.com/groups/1752781305880402/" target="_blank" rel="noopener">Get the Invite in the Group</a>
         </article>
       </div>
@@ -688,6 +707,65 @@
     </div>
   </section>
 
+  <section id="safetrade">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="rule"></div>
+        <h2>Safe Trading Guide</h2>
+        <p class="lead">All buying and selling and trading in TCG CNY happens in the Facebook group and live chat happens on Discord. This website does not host trades. Read this guide before your next deal so you can meet with confidence and protect your collection.</p>
+      </div>
+      <div class="safe-route">
+        <div>
+          <h3>Where Trading Happens</h3>
+          <p>Talk and trade in the Facebook group. Chat live on Discord. This site is a guide and alert hub and does not host buying or selling or trading.</p>
+        </div>
+        <div class="route-btns">
+          <a class="btn btn-gold" href="https://facebook.com/groups/1752781305880402/" target="_blank" rel="noopener">Trade in the Facebook Group</a>
+          <a class="btn btn-ghost" href="https://facebook.com/groups/1752781305880402/" target="_blank" rel="noopener">Get the Discord Invite in the Group</a>
+        </div>
+      </div>
+      <div class="split-grid safe-grid">
+        <article class="gcard">
+          <div class="gicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.6 8-10V5.2L12 2 4 5.2V12c0 6.4 8 10 8 10z"/><path d="M9 11.5l2 2 4-4.5"/></svg></div>
+          <h3>Meet Smart</h3>
+          <p>Meet in public places in daylight. Shop counters and police station safe exchange areas are good choices. Bring a friend for high value deals. Never go to the home of a stranger and never invite a stranger to yours.</p>
+        </article>
+        <article class="gcard">
+          <div class="gicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg></div>
+          <h3>See It in Hand</h3>
+          <p>Check cards in person before money moves. Look at print quality and texture and edges. Compare each card against a card you know is real. Be careful with deals that seem far below market value.</p>
+        </article>
+        <article class="gcard">
+          <div class="gicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/><path d="M6 12h.01M18 12h.01"/></svg></div>
+          <h3>Pay Smart</h3>
+          <p>Cash in person is safest. Avoid gift cards and wire transfers. Treat shipping deals with people you do not know as high risk. Never pay in advance for a card you have not seen from someone with no history in the group.</p>
+        </article>
+        <article class="gcard">
+          <div class="gicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h13M13 4.5L16.5 8 13 11.5M20 16H7M11 12.5L7.5 16l3.5 3.5"/></svg></div>
+          <h3>Trade Fair</h3>
+          <p>Agree on values up front using recent sold prices. State condition honestly. Price shaming is not welcome in TCG CNY.</p>
+        </article>
+        <article class="gcard">
+          <div class="gicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.8L2.6 17a2 2 0 0 0 1.7 3h15.4a2 2 0 0 0 1.7-3L13.7 3.8a2 2 0 0 0-3.4 0z"/></svg></div>
+          <h3>When Something Goes Wrong</h3>
+          <p>Stop the deal. Keep screenshots of the conversation. Report scams or counterfeits to the admin team at <a href="mailto:admin@tcgcny.com">admin@tcgcny.com</a>. Buying and selling and trading in the group follows the group rules and the admin team can remove posts and members who break them.</p>
+        </article>
+        <article class="gcard">
+          <div class="gicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9.5" cy="7.5" r="3.5"/><path d="M22 21v-2a4 4 0 0 0-3-3.85"/><path d="M15.5 4.15a3.5 3.5 0 0 1 0 6.7"/></svg></div>
+          <h3>Trade With People You Can Know</h3>
+          <p>Trading inside the group means real profiles and real history and an admin team who can help when a deal goes wrong. That is why TCG CNY keeps trading in the group and chat on Discord.</p>
+        </article>
+      </div>
+      <div class="safe-cta">
+        <div>
+          <h3>Ready to Trade</h3>
+          <p>Head to the group to post and trade. Head to Discord to chat live. Use this guide for every deal.</p>
+        </div>
+        <a class="btn btn-gold" href="https://facebook.com/groups/1752781305880402/" target="_blank" rel="noopener">Trade in the Facebook Group</a>
+      </div>
+    </div>
+  </section>
+
   <section id="events">
     <div class="wrap">
       <div class="sec-head">
@@ -822,6 +900,7 @@
           <li><a href="#alerts">Latest Alerts</a></li>
           <li><a href="#essentials">Collector Essentials</a></li>
           <li><a href="#guide">Buyers Guide</a></li>
+          <li><a href="#safetrade">Safe Trading Guide</a></li>
           <li><a href="#events">Meetups and Events</a></li>
           <li><a href="#optics">TCG Optics</a></li>
           <li><a href="#support">Support and Shop</a></li>
