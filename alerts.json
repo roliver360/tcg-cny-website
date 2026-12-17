@@ -1,1 +1,229 @@
-{"alerts":[{"category":"Online Drop","games":["Pokémon"],"id":"2026-12-10-target-pokemon-drawings-dec11","link":"https://www.target.com/p/moo/A-1010892065","link_label":"Enter at Target","posted":"Thu, Dec 10, 5:15 PM","retailer":"Target","status":"Open Now","summary":"Target has opened a new round of free Pokémon TCG drawings, including the 30th Celebration Greninja ex Box at $29.99 and the Mega Charizard X ex Ultra Premium Collection at $129.99. Entries close Friday, December 11 at 11:00 AM Eastern, selected guests are emailed and have 24 hours to buy, and drawing orders ship only.","title":"New Target Pokémon Drawings Open Now"},{"category":"Online Drop","games":["One Piece"],"id":"2026-12-10-target-one-piece-drawings","link":"https://www.target.com/p/one-piece-card-game-shanks-benn-beckman-illustration-box-ib-10/-/A-1012438501","link_label":"Enter at Target","posted":"Thu, Dec 10, 2:44 PM","retailer":"Target","status":"Open Now","summary":"Target has opened a separate drawing for each One Piece Illustration Box. Vol. 9 Sanji and Pudding and Vol. 10 Shanks and Benn Beckman are $23.99 each, and each box holds OP17 and OP18 packs plus promo cards. Entry is one per guest per drawing and no closing time is listed, so enter soon.","title":"Target One Piece Illustration Box Drawings Open"},{"category":"Rumor","games":["Pokémon"],"id":"2026-12-10-target-pallets-rumor","link":"https://www.target.com/b/pokemon/-/N-569t0?sortBy=newest","link_label":"Pokémon at Target","posted":"Thu, Dec 10, 3:17 AM","retailer":"Target","status":"Coming Dec 11","summary":"Unconfirmed. Reports say most Target stores may receive a Pokémon TCG replenishment pallet on Friday, December 11 at store opening, and select stores may get a second pallet of earlier releases on Sunday, December 13 with purchase limits expected. Target has not confirmed this restock and contents and prices are unknown.","title":"Target Pokémon Pallets Reported December 11"},{"category":"Announcement","games":["All"],"id":"2026-12-10-best-buy-gift-ready-deals","link":"https://corporate.bestbuy.com/2026/holiday-deals/","link_label":"Deal details at Best Buy","posted":"Thu, Dec 10, 3:17 AM","retailer":"Best Buy","status":"Starts Dec 11","summary":"Best Buy Gift Ready Deals run Friday, December 11 through Thursday, December 17, with savings of up to 50 percent on holiday gifts including trading cards. Best Buy has not listed which trading card products are included, so check the selection early on December 11 and confirm the seller and final price before you buy.","title":"Best Buy Trading Card Deals Start December 11"},{"category":"Local Events","games":["Lorcana","Magic: The Gathering","Riftbound"],"id":"2026-12-10-local-events","link":"https://www.facebook.com/TCGCNYPage/","link_label":"Full list on the Facebook Page","posted":"Thu, Dec 10, 6:09 AM","retailer":"Local Shops","status":"Tonight","summary":"Tonight across Central New York: Thursday Night Lorcana at Flipside Gaming in Clifton Park at 6 PM with free entry, Thursday Pauper at Unplugged Gaming in Manlius at 6:30 PM, MTG Pauper at Legacy Games in Webster at 6:30 PM, and Nexus Night Riftbound at Dame Games in North Syracuse and Ravenswood Comics in New Hartford, both at 6 PM.","title":"Local Events for Thursday, December 10"},{"category":"Event","games":["Riftbound"],"id":"2026-12-10-riftbound-regional-philadelphia","link":"https://www.tixr.com/groups/riftboundus/events/riftbound-regional-philadelphia-216831","link_label":"Badges at Tixr","posted":"Thu, Dec 10, 2:31 AM","retailer":"Tixr","status":"Open Now","summary":"Badge sales are open for Riftbound Regional Philadelphia, running February 12 to 14, 2027 at the Pennsylvania Convention Center. A Standard Admission Badge is required to attend, Main Event tickets are sold separately, each attendee may hold one badge, and competitors need a valid Riot Account.","title":"Riftbound Regional Philadelphia Badge Sales Open"},{"category":"Event","games":["Riftbound"],"id":"2026-12-08-riftbound-convergence-fest","link":"https://playriftbound.com/en-us/news/announcements/celebrate-convergence-fest-at-american-game-stores","link_label":"Details at Riftbound","posted":"Tue, Dec 8","retailer":"Local Shops","status":"Happening Now","summary":"Riot is bringing Convergence Fest to participating local game stores across the United States from Wednesday, December 9 through Tuesday, December 15. Participating stores hand out the exclusive Ionic Spark promo while supplies last, so check with your local shop before you go.","title":"Riftbound Convergence Fest at Local Game Stores"},{"category":"Event","games":["Pokémon"],"id":"2026-12-08-euic-registration","link":"https://www.pokemon.com/us/news/registration-for-the-2027-europe-international-championships-opens-soon","link_label":"Details at Pokémon","posted":"Tue, Dec 8","retailer":"Pokémon","status":"Opens Dec 15","summary":"Competitor registration for the 2027 Europe International Championships opens in two waves through the registration portal. Wave 1 is December 15 at 2:00 PM Eastern and Wave 2 is December 16 at 4:00 AM Eastern, with spectator registration December 16 at 2:00 PM Eastern. The event runs February 19 to 21, 2027 at ExCeL London.","title":"2027 Europe International Championships Registration Opens Soon"}],"updated":"2026-12-10T17:15:00-05:00"}
+{
+  "alerts": [
+    {
+      "id": "2026-12-16-costco-mew-mewtwo-queue-rumor",
+      "category": "Rumor",
+      "games": [
+        "Pokémon"
+      ],
+      "title": "Costco Mew and Mewtwo 2 Pack Queue Reported Open",
+      "summary": "Unconfirmed reports say a Costco.com waiting room opened on the evening of Wednesday, December 16, 2026 for the Pokemon TCG 30th Celebration Figure Collection 2 pack, Mew and Mewtwo, at $50.99, with the product seen in stock at 6:21 PM Eastern. Each collection holds a figure, a foil promo, an oversize card and 5 booster packs. Reports say a Costco membership is required. The purchase limit for this round is not confirmed, and the waiting room can close at any time.",
+      "retailer": "Costco",
+      "posted": "Wed, Dec 16, 7:17 PM",
+      "status": "Open Now",
+      "link": "https://www.costco.com/s?keyword=pokemon%20trading%20cards",
+      "link_label": "Check at Costco"
+    },
+    {
+      "id": "2026-12-16-sams-club-pokemon-drawing-round2-rumor",
+      "category": "Rumor",
+      "games": [
+        "Pokémon"
+      ],
+      "title": "New Sam's Club Pokemon Drawing Open Now",
+      "summary": "Unconfirmed reports agree a new Sam's Club online drawing opened on Wednesday, December 16, 2026 for the Pokemon TCG 30th Celebration 4 Mini Tins + Promo Cards at $34.98, separate from the drawing that closed on December 15. Four mini tins, each with 2 booster packs and a promo card. Entry is free for eligible members who held membership at least 30 days before the drawing date, one entry per drawing. If selected, Sam's Club places the order with the payment and address entered. The closing time is not confirmed yet, so check the entry period on the page first.",
+      "retailer": "Sam's Club",
+      "posted": "Wed, Dec 16, 4:45 PM",
+      "status": "Open Now",
+      "link": "https://www.samsclub.com/shop/collectibles/draw",
+      "link_label": "Enter at Sam's Club"
+    },
+    {
+      "id": "2026-12-16-pokemon-league-kits-jan2027",
+      "category": "Event",
+      "games": [
+        "Pokémon"
+      ],
+      "title": "New Pokemon League Kits Coming in January 2027",
+      "summary": "New League kits arrive at Play Pokemon stores in January 2027 with prize sticker sheets and acrylic standees featuring Groudon, Kyogre, and Rayquaza, awarded randomly to Trainers who earn the monthly max League activity points. This quarter adds a bonus Play Your Way activity with an Alternative Play Handbook and activity sheets. Find a store with the official Event Locator.",
+      "retailer": "Pokemon",
+      "posted": "Wed, Dec 16, 2:00 PM",
+      "status": "Coming Jan 2027",
+      "link": "https://www.pokemon.com/us/news/new-pokemon-league-kits-are-coming-to-play-pokemon-stores-in-january-2027",
+      "link_label": "Read at Pokemon.com"
+    },
+    {
+      "id": "2026-12-16-walmart-pokemon-drawing",
+      "category": "Online Drop",
+      "games": [
+        "Pokémon"
+      ],
+      "title": "Walmart Pokemon Drawing Today",
+      "summary": "Walmart runs a Pokemon drawing on Wednesday, December 16, 2026 from 5:00 to 6:00 PM Eastern, including the 30th Celebration Elite Trainer Box, Ultra Premium Collection, Ditto Premium Collection, Booster Bundle, Mini Tins, Sylveon ex and Greninja ex boxes, and the Ascended Heroes Elite Trainer Box. Entry is free, one entry per item. If selected, Walmart places the order and charges your saved payment method. Prices are shown on the drawing page.",
+      "retailer": "Walmart",
+      "posted": "Wed, Dec 16, 1:45 AM",
+      "status": "Tonight",
+      "link": "https://www.walmart.com/cp/3223063",
+      "link_label": "Enter at Walmart"
+    },
+    {
+      "id": "2026-12-15-sams-club-pokemon-drawing-rumor",
+      "category": "Rumor",
+      "games": [
+        "Pokémon"
+      ],
+      "title": "Sam's Club Pokemon Drawing Closes Tonight",
+      "summary": "Reports agree Sam's Club is running its first Pokemon drawing on Tuesday, December 15, 2026 for the Pokemon TCG 30th Celebration Mini Tin 4 Pack at $35, and the official drawing page is live. Entries close at 10:00 PM Eastern. Reports say only members who joined at least 30 days before the drawing can enter. An entry is a purchase commitment: if selected, the order is placed with the payment entered, entries cannot be changed or canceled, and winners get 6 hours to ask for cancellation.",
+      "retailer": "Sam's Club",
+      "posted": "Tue, Dec 15, 7:47 PM",
+      "status": "Open Now",
+      "link": "https://www.samsclub.com/shop/collectibles/draw",
+      "link_label": "Enter at Sam's Club"
+    },
+    {
+      "id": "2026-12-15-costco-upc-queue-rumor",
+      "category": "Rumor",
+      "games": [
+        "Pokémon"
+      ],
+      "title": "Costco Day and Night UPC Queue Reported Open",
+      "summary": "Unconfirmed reports say a Costco.com queue opened on the evening of Tuesday, December 15, 2026 for the Pokemon TCG 30th Celebration Ultra Premium Collection 2 pack, Day and Night, at $287.99, with the event beginning at 6:24 PM Eastern. Waits of more than an hour were reported early on. Costco has not announced this, and the purchase limit for this round is not confirmed, so check the site before acting.",
+      "retailer": "Costco",
+      "posted": "Tue, Dec 15, 6:58 PM",
+      "status": "Open Now",
+      "link": "https://www.costco.com/pokmon-tcg-30th-celebration-ultra-premium-collection-2-pack-day--night-bundle.product.4201063569.html",
+      "link_label": "Check at Costco"
+    },
+    {
+      "id": "2026-12-15-target-black-kyurem-drawing-rumor",
+      "category": "Rumor",
+      "games": [
+        "Pokémon"
+      ],
+      "title": "Target Drawing Reports For Black Kyurem Box",
+      "summary": "Unconfirmed reports say a Target drawing opened on the morning of Tuesday, December 15, 2026 for the Pokemon Trading Card Game Black Kyurem ex and Melmetal ex box at $49.99. Reports disagree on the format, with one calling it a drawing and another showing the product in stock online, and no closing time was posted. Check the Target product page and the Target app now.",
+      "retailer": "Target",
+      "posted": "Tue, Dec 15, 11:52 AM",
+      "status": "Open Now",
+      "link": "https://www.target.com/p/pok-233-mon-trading-card-game-black-kyurem-ex-38-melmetal-ex/-/A-94827546",
+      "link_label": "Check at Target"
+    },
+    {
+      "id": "2026-12-15-target-pokemon-drawings-round2-rumor",
+      "category": "Rumor",
+      "games": [
+        "Pokémon"
+      ],
+      "title": "Target Pokemon Drawings Reported Open Again",
+      "summary": "Unconfirmed reports say Target loaded a new round of 18 Pokemon drawings overnight into Tuesday, December 15, 2026, including both 30th Celebration Ultra Premium Collections at $250 each, Unova Heavy Hitters at $80, the Ditto Premium Collection at $50, and a Mega Forces Darkrai Tin at $25. Enter again even if you entered or won before. No closing time is posted, so enter promptly.",
+      "retailer": "Target",
+      "posted": "Tue, Dec 15, 11:05 AM",
+      "status": "Open Now",
+      "link": "https://www.target.com/p/pok-233-mon-trading-card-game-unova-heavy-hitters-premium-collection/-/A-1013645543",
+      "link_label": "Enter at Target"
+    },
+    {
+      "id": "2026-12-14-costco-waiting-room-rumor",
+      "category": "Rumor",
+      "games": [
+        "Pokémon"
+      ],
+      "title": "Costco Waiting Room Reported Open",
+      "summary": "Unconfirmed reports say a Costco.com waiting room opened on the evening of Monday, December 14, 2026, pointing to the Pokemon TCG 30th Celebration Elite Trainer Box and Booster Bundle 2 pack at $125.99, with a limit of 1 unit per membership every 7 days on the official product page. Costco has not announced this, and another Costco Pokemon listing was also detected tonight, so check the site before acting.",
+      "retailer": "Costco",
+      "posted": "Mon, Dec 14, 9:52 PM",
+      "status": "Open Now",
+      "link": "https://www.costco.com/.product.4201053980.html",
+      "link_label": "Check at Costco"
+    },
+    {
+      "id": "2026-12-14-secret-lair-marvel-doomsdrop-reveal",
+      "category": "Online Drop",
+      "games": [
+        "Magic: The Gathering"
+      ],
+      "title": "Secret Lair x Marvel Doomsdrop Full Reveal",
+      "summary": "Wizards of the Coast revealed the full Doomsdrop lineup on Monday, December 14. Three Secret Lair x Marvel drops, The Will of Doom, Bound by Fate, and Squirrel Girl, go on sale Wednesday, December 16, 2026 at 12:00 PM Eastern on the Secret Lair storefront, each $29.99 non foil and $39.99 foil, with bundles at $85.99, $114.99, and $199.99, while supplies last.",
+      "retailer": "Secret Lair",
+      "posted": "Mon, Dec 14, 9:40 PM",
+      "status": "Opens Dec 16",
+      "link": "https://magic.wizards.com/en/news/announcements/secret-lair-announces-doomsdrop",
+      "link_label": "Details at Wizards of the Coast"
+    },
+    {
+      "id": "2026-12-14-pokemon-center-flowing-fists-preorders-rumor",
+      "category": "Rumor",
+      "games": [
+        "Pokémon"
+      ],
+      "title": "Pokemon Center Flowing Fists Preorders Reported Live",
+      "summary": "Unconfirmed reports say Pokemon Center opened Flowing Fists preorders on Monday, December 14, for release on Saturday, February 6, 2027. The Pokemon Center Elite Trainer Box is reported at $59.99 and the Booster Bundle at $26.94, while reports disagree on the Display Box price. Pokemon Center has not confirmed this, so check the site before acting.",
+      "retailer": "Pokémon Center",
+      "posted": "Mon, Dec 14, 12:30 PM",
+      "status": "Open Now",
+      "link": "https://www.pokemoncenter.com",
+      "link_label": "Check at Pokémon Center"
+    },
+    {
+      "category": "Rumor",
+      "games": [
+        "Pokémon"
+      ],
+      "id": "2026-12-14-target-pokemon-drawings-rumor",
+      "link": "https://www.target.com/p/tempo/-/A-1012850572",
+      "link_label": "Pokémon at Target",
+      "posted": "Mon, Dec 14, 6:30 AM",
+      "retailer": "Target",
+      "status": "Open Now",
+      "summary": "Unconfirmed. Reports say a new round of Pokemon drawings loaded at Target overnight, including both 30th Celebration Ultra Premium Collections at $249.99 each, the Mega Evolution Delta Reign Booster Display at $179.99, Unova Heavy Hitters Premium Collection at $79.99, the 30th Celebration Ditto Premium Collection at $49.99, and the 30th Celebration Sylveon ex Box at $29.99. No closing time is posted, so check the Target app first.",
+      "title": "Target Pokemon Drawings Reported Open"
+    },
+    {
+      "category": "Announcement",
+      "games": [
+        "All"
+      ],
+      "id": "2026-12-10-best-buy-gift-ready-deals",
+      "link": "https://corporate.bestbuy.com/2026/holiday-deals/",
+      "link_label": "Deal details at Best Buy",
+      "posted": "Thu, Dec 10, 3:17 AM",
+      "retailer": "Best Buy",
+      "status": "Starts Dec 11",
+      "summary": "Best Buy Gift Ready Deals run Friday, December 11 through Thursday, December 17, with savings of up to 50 percent on holiday gifts including trading cards. Best Buy has not listed which trading card products are included, so check the selection early on December 11 and confirm the seller and final price before you buy.",
+      "title": "Best Buy Trading Card Deals Start December 11"
+    },
+    {
+      "category": "Event",
+      "games": [
+        "Riftbound"
+      ],
+      "id": "2026-12-10-riftbound-regional-philadelphia",
+      "link": "https://www.tixr.com/groups/riftboundus/events/riftbound-regional-philadelphia-216831",
+      "link_label": "Badges at Tixr",
+      "posted": "Thu, Dec 10, 2:31 AM",
+      "retailer": "Tixr",
+      "status": "Open Now",
+      "summary": "Badge sales are open for Riftbound Regional Philadelphia, running February 12 to 14, 2027 at the Pennsylvania Convention Center. A Standard Admission Badge is required to attend, Main Event tickets are sold separately, each attendee may hold one badge, and competitors need a valid Riot Account.",
+      "title": "Riftbound Regional Philadelphia Badge Sales Open"
+    },
+    {
+      "category": "Event",
+      "games": [
+        "Riftbound"
+      ],
+      "id": "2026-12-08-riftbound-convergence-fest",
+      "link": "https://playriftbound.com/en-us/news/announcements/celebrate-convergence-fest-at-american-game-stores",
+      "link_label": "Details at Riftbound",
+      "posted": "Tue, Dec 8",
+      "retailer": "Local Shops",
+      "status": "Happening Now",
+      "summary": "Riot is bringing Convergence Fest to participating local game stores across the United States from Wednesday, December 9 through Tuesday, December 15. Participating stores hand out the exclusive Ionic Spark promo while supplies last, so check with your local shop before you go.",
+      "title": "Riftbound Convergence Fest at Local Game Stores"
+    },
+    {
+      "category": "Event",
+      "games": [
+        "Pokémon"
+      ],
+      "id": "2026-12-08-euic-registration",
+      "link": "https://www.pokemon.com/us/news/registration-for-the-2027-europe-international-championships-opens-soon",
+      "link_label": "Details at Pokémon",
+      "posted": "Tue, Dec 8",
+      "retailer": "Pokémon",
+      "status": "Opens Dec 15",
+      "summary": "Competitor registration for the 2027 Europe International Championships opens in two waves through the registration portal. Wave 1 is December 15 at 2:00 PM Eastern and Wave 2 is December 16 at 4:00 AM Eastern, with spectator registration December 16 at 2:00 PM Eastern. The event runs February 19 to 21, 2027 at ExCeL London.",
+      "title": "2027 Europe International Championships Registration Opens Soon"
+    }
+  ],
+  "updated": "2026-12-16T19:17:00-05:00"
+}
