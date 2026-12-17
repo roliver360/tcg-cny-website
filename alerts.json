@@ -1,6 +1,20 @@
 {
   "alerts": [
     {
+      "id": "2026-12-16-yugioh-pride-and-soul",
+      "category": "News",
+      "games": [
+        "Yu-Gi-Oh!"
+      ],
+      "title": "Yu-Gi-Oh! Pride and Soul Announced",
+      "summary": "Konami has announced Pride and Soul, the next Yu-Gi-Oh! core booster set built around Blue-Eyes White Dragon and Kaiba. It brings back Blue-Eyes Chaos MAXIMUM Dragon, introduces the Endless Darkness Field Spell and Neo Blue-Eyes Hyper Ultimate Dragon, and contains 10 Secret Rares, 14 Ultra Rares, 26 Super Rares and 50 Commons, plus Starlight Rare versions. Display boxes hold 24 packs of 9 cards. The US release is set for April 16, 2027.",
+      "retailer": "Konami",
+      "posted": "Wed, Dec 16, 8:48 PM",
+      "status": "Coming Apr 16, 2027",
+      "link": "https://www.yugioh-card.com/eu/product/pride-and-soul/",
+      "link_label": "Details at Konami"
+    },
+    {
       "id": "2026-12-16-costco-mew-mewtwo-queue-rumor",
       "category": "Rumor",
       "games": [
@@ -225,5 +239,5 @@
       "title": "2027 Europe International Championships Registration Opens Soon"
     }
   ],
-  "updated": "2026-12-16T19:17:00-05:00"
+  "updated": "2026-12-16T20:48:00-05:00"
 }
