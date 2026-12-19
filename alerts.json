@@ -1,6 +1,34 @@
 {
   "alerts": [
     {
+      "id": "2026-12-17-target-drawing-darkrai-rumor",
+      "category": "Rumor",
+      "games": [
+        "Pokémon"
+      ],
+      "title": "Target Drawing Reported Live Again, Mega Forces Tin Darkrai ex",
+      "summary": "Reports say a new Target drawing round opened the afternoon of December 17, 2026, including the Mega Forces Tin Darkrai ex at $24.99. Target has not confirmed the round, so this is unconfirmed. Reports mention one more Mega Forces tin in the round without naming it, and no closing time has been posted. Entry is free and you pay only if selected.",
+      "retailer": "Target",
+      "posted": "Thu, Dec 17, 4:15 PM",
+      "status": "Open Now",
+      "link": "https://www.target.com/p/2026-pok-233-mon-mega-forces-tin-darkrai-ex/-/A-1012944745",
+      "link_label": "Enter at Target"
+    },
+    {
+      "id": "2026-12-17-pokemon-prize-pack-series-ten",
+      "category": "News",
+      "games": [
+        "Pokémon"
+      ],
+      "title": "Pokémon Prize Pack Series Ten Starts January 1 at Local Leagues",
+      "summary": "Starting January 1, 2027, participating Play! Pokémon Stores will hand out Prize Pack Series Ten at League events. Each pack holds six cards from a pool of over 100 cards from Mega Evolution expansions, all with the Play! Pokémon stamp, including Abra, Kadabra, Alakazam, Banette, Mega Darkrai ex, Mega Greninja ex, and Dhelmise. Distribution varies by store, and more active Leagues will have more packs.",
+      "retailer": "Pokémon",
+      "posted": "Thu, Dec 17, 12:00 PM",
+      "status": "Starts Jan 1, 2027",
+      "link": "https://www.pokemon.com/us/news/receive-play-pokemon-prize-pack-series-ten-at-your-local-play-pokemon-store",
+      "link_label": "Details at Pokémon"
+    },
+    {
       "id": "2026-12-16-yugioh-pride-and-soul",
       "category": "News",
       "games": [
@@ -55,34 +83,6 @@
       "status": "Coming Jan 2027",
       "link": "https://www.pokemon.com/us/news/new-pokemon-league-kits-are-coming-to-play-pokemon-stores-in-january-2027",
       "link_label": "Read at Pokemon.com"
-    },
-    {
-      "id": "2026-12-16-walmart-pokemon-drawing",
-      "category": "Online Drop",
-      "games": [
-        "Pokémon"
-      ],
-      "title": "Walmart Pokemon Drawing Today",
-      "summary": "Walmart runs a Pokemon drawing on Wednesday, December 16, 2026 from 5:00 to 6:00 PM Eastern, including the 30th Celebration Elite Trainer Box, Ultra Premium Collection, Ditto Premium Collection, Booster Bundle, Mini Tins, Sylveon ex and Greninja ex boxes, and the Ascended Heroes Elite Trainer Box. Entry is free, one entry per item. If selected, Walmart places the order and charges your saved payment method. Prices are shown on the drawing page.",
-      "retailer": "Walmart",
-      "posted": "Wed, Dec 16, 1:45 AM",
-      "status": "Tonight",
-      "link": "https://www.walmart.com/cp/3223063",
-      "link_label": "Enter at Walmart"
-    },
-    {
-      "id": "2026-12-15-sams-club-pokemon-drawing-rumor",
-      "category": "Rumor",
-      "games": [
-        "Pokémon"
-      ],
-      "title": "Sam's Club Pokemon Drawing Closes Tonight",
-      "summary": "Reports agree Sam's Club is running its first Pokemon drawing on Tuesday, December 15, 2026 for the Pokemon TCG 30th Celebration Mini Tin 4 Pack at $35, and the official drawing page is live. Entries close at 10:00 PM Eastern. Reports say only members who joined at least 30 days before the drawing can enter. An entry is a purchase commitment: if selected, the order is placed with the payment entered, entries cannot be changed or canceled, and winners get 6 hours to ask for cancellation.",
-      "retailer": "Sam's Club",
-      "posted": "Tue, Dec 15, 7:47 PM",
-      "status": "Open Now",
-      "link": "https://www.samsclub.com/shop/collectibles/draw",
-      "link_label": "Enter at Sam's Club"
     },
     {
       "id": "2026-12-15-costco-upc-queue-rumor",
@@ -237,7 +237,87 @@
       "status": "Opens Dec 15",
       "summary": "Competitor registration for the 2027 Europe International Championships opens in two waves through the registration portal. Wave 1 is December 15 at 2:00 PM Eastern and Wave 2 is December 16 at 4:00 AM Eastern, with spectator registration December 16 at 2:00 PM Eastern. The event runs February 19 to 21, 2027 at ExCeL London.",
       "title": "2027 Europe International Championships Registration Opens Soon"
+    },
+    {
+      "category": "Event",
+      "games": [
+        "Dragon Ball Super"
+      ],
+      "id": "2026-12-18-dragon-ball-st02-release-event",
+      "link": "https://www.dbs-cardgame.com/fw/en/events/02_352.html",
+      "link_label": "Details at Dragon Ball Super Card Game",
+      "posted": "Fri, Dec 18",
+      "retailer": "Bandai",
+      "status": "Jan 15 to 21, 2027",
+      "summary": "Bandai announced a sealed format release event for STORY BOOSTER 02 at participating local game stores, January 15 to 21, 2027. Store applications open January 1, 2027 through Bandai TCG Plus. Everyone who takes part receives an ST02 Release Event Pack with two cards per pack from 75 types.",
+      "title": "Dragon Ball Super Fusion World ST02 Release Event Announced"
+    },
+    {
+      "id": "2026-12-18-walmart-pokemon-drawing-dec21",
+      "category": "Online Drop",
+      "games": [
+        "Pokemon"
+      ],
+      "title": "Walmart Pokemon Drawing Monday December 21",
+      "summary": "Walmart runs an online drawing Monday, December 21 from 5:00 PM to 6:00 PM Eastern for Pokemon TCG sealed product: Mystery Power Box Vault Edition $99.97, Unova Heavy Hitters Premium Collection $79.97, Destined Rivals Elite Trainer Box $69.97, 30th Celebration Tin 2 Count Bundle $69.00, and 30th Celebration Binder Collection $39.97 (list price $31.99, above list). Entry is free with a Walmart account. Winners are picked at random and charged automatically.",
+      "link": "https://www.walmart.com/shop/collectibles/draw",
+      "link_label": "Enter at Walmart",
+      "posted": "Fri, Dec 18",
+      "retailer": "Walmart",
+      "status": "Mon, Dec 21, 5 to 6 PM ET"
+    },
+    {
+      "id": "2026-12-18-target-one-piece-st37-38-drawing",
+      "category": "Online Drop",
+      "games": [
+        "One Piece"
+      ],
+      "title": "One Piece Starter Deck Drawings Open at Target",
+      "summary": "Target has drawings open now for both new One Piece starter decks, ST 37 The Desert Princess And The Pirates and ST 38 Baroque Works, at $17.99 each. No closing time is shown on the Target pages, so enter soon.",
+      "link": "https://www.target.com/p/zephyr/-/A-1012363464",
+      "link_label": "Enter at Target",
+      "posted": "Fri, Dec 18",
+      "retailer": "Target",
+      "status": "Open Now"
+    },
+    {
+      "id": "2026-12-18-walmart-pokemon-queue-dec21",
+      "category": "Online Drop",
+      "games": [
+        "Pokémon"
+      ],
+      "title": "Walmart Pokemon Queue Monday Night",
+      "summary": "A second Pokemon window follows the Monday drawing at Walmart online on Monday, December 21, 2026 at 9:00 PM Eastern: Perfect Order Elite Trainer Box $69.00 and a Pitch Black bundle at about $35.00. Reports agree on the retailer, time, and products; the queue has not yet appeared on the Walmart page, and reports differ slightly on the bundle name and exact cents.",
+      "link": "https://www.walmart.com/shop/collectibles/draw",
+      "link_label": "Watch at Walmart",
+      "posted": "Fri, Dec 18",
+      "retailer": "Walmart",
+      "status": "Upcoming"
+    },
+    {
+      "id": "2026-12-19-dbs-3rd-anniversary-set",
+      "category": "Announcement",
+      "games": [
+        "Dragon Ball Super"
+      ],
+      "title": "Dragon Ball Super Fusion World 3rd Anniversary Set Announced",
+      "summary": "Bandai has announced a 3rd Anniversary Set for Dragon Ball Super Card Game Fusion World, coming in January 2027. Inside: 10 alt art cards with foil stamping, 5 special energy markers, a synthetic leather card case, 5 special power counters, and a special storage box. Price and exact release day not yet announced.",
+      "link": "https://www.dbs-cardgame.com/fw/en/products/01_580.html",
+      "link_label": "See it at Bandai",
+      "posted": "Sat, Dec 19",
+      "retailer": "Bandai",
+      "status": "Open Now"
+    },
+    {
+      "id": "2026-12-19-regal-doctor-doom-mtg",
+      "date": "2026-12-19",
+      "category": "Event",
+      "title": "Free Doctor Doom Magic Promo at Regal This Weekend",
+      "summary": "Regal Rewards members get a free foil Doctor Doom, King of Latveria Magic promo when they see Avengers: Doomsday in Infinity Vision, December 17 to 20, 2026, while supplies last. Regal Crossgates in Albany lists a ScreenX Infinity Vision showing on Sunday, December 20.",
+      "status": "Open Now",
+      "link": "https://www.regmovies.com/movies/avengers-doomsday-ho00012935?date=12-20-2026&id=303264&site=1737",
+      "updated": "2026-12-19T11:30:00-05:00"
     }
   ],
-  "updated": "2026-12-16T20:48:00-05:00"
+  "updated": "2026-12-19T03:15:00-05:00"
 }
